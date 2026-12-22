@@ -35,7 +35,7 @@
     "@modelcontextprotocol/sdk": "1.32.1",
     "@tabler/icons-react": "3.49.0",
     "@zip.js/zip.js": "2.23.0",
-    "better-auth": "1.7.7",
+    "better-auth": "1.7.16",
     "lib0": "0.2.119",
     "partyserver": "0.5.10",
     "react": "19.3.0",
